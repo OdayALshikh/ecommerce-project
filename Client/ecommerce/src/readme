@@ -1,0 +1,28 @@
+ecommerce/
+ ┣ src/
+ ┃ ┣ components/       # المكونات (Header, Footer, Navbar, Card...)
+ ┃ ┣ pages/            # الصفحات (Home, Products, Cart, Checkout...)
+ ┃ ┣ context/          # Context API (لإدارة Cart أو Auth)
+ ┃ ┣ services/         # طلبات API (مثل المنتجات، تسجيل المستخدم...)
+ ┃ ┣ types/            # تعريفات TypeScript (Product, User...)
+ ┃ ┣ App.tsx
+ ┃ ┗ main.tsx
+ ┣ public/             # صور ولوجو
+ ┣ index.html
+ ┣ package.json
+ ┗ tsconfig.json
+
+
+📌 6. الصفحات الأساسية
+
+🏠 Home (عرض المنتجات)
+
+📦 Products (جميع المنتجات مع فلترة)
+
+🛒 Cart (سلة المشتريات)
+
+💳 Checkout (الدفع)
+
+👤 Login / Register (المستخدمين)
+
+⚙️ Admin Dashboard (لو بدك تتحكم بالمنتجات والمستخدمين)
